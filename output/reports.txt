@@ -1,0 +1,220 @@
+==================================================
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 11:28:47
+Service       : payment-api
+Status        : degraded
+Final Severity: HIGH
+Priority Score: 10
+
+⚠ Issues Found:
+- CPU usage is critically high
+- Too many errors detected
+- Response time is slow
+- Memory usage is high
+
+✅ Suggested Actions:
+- Restart service or scale infrastructure
+- Check logs and API endpoints
+- Optimize database queries
+- Check memory leaks or restart service
+
+📋 Checklist:
+[ ] High CPU Usage
+[ ] High Error Rate
+[ ] Slow Response
+[ ] High Memory Usage
+==================================================
+
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 12:38:18
+Service       : payment-api
+Status        : degraded
+Final Severity: HIGH
+Priority Score: 10
+
+⚠ Issues Found:
+- CPU usage is critically high
+- Too many errors detected
+- Response time is slow
+- Memory usage is high
+
+✅ Suggested Actions:
+- Restart service or scale infrastructure
+- Check logs and API endpoints
+- Optimize database queries
+- Check memory leaks or restart service
+
+📋 Checklist:
+[ ] High CPU Usage
+[ ] High Error Rate
+[ ] Slow Response
+[ ] High Memory Usage
+==================================================
+
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 12:38:35
+Service       : payment-api
+Status        : degraded
+Final Severity: HIGH
+Priority Score: 10
+
+⚠ Issues Found:
+- CPU usage is critically high
+- Too many errors detected
+- Response time is slow
+- Memory usage is high
+
+✅ Suggested Actions:
+- Restart service or scale infrastructure
+- Check logs and API endpoints
+- Optimize database queries
+- Check memory leaks or restart service
+
+📋 Checklist:
+[ ] High CPU Usage
+[ ] High Error Rate
+[ ] Slow Response
+[ ] High Memory Usage
+==================================================
+
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 12:38:54
+Service       : user-service
+Status        : healthy
+Final Severity: LOW
+Priority Score: 0
+
+⚠ Issues Found:
+No issues detected
+
+✅ Suggested Actions:
+No action needed
+
+📋 Checklist:
+[ ] System is healthy
+==================================================
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 15:01:43
+Service       : payment-api
+Status        : degraded
+Final Severity: HIGH
+Priority Score: 10
+
+⚠ Issues Found:
+- CPU usage is critically high
+- Too many errors detected
+- Response time is slow
+- Memory usage is high
+
+✅ Suggested Actions:
+- Restart service or scale infrastructure
+- Check logs and API endpoints
+- Optimize database queries
+- Check memory leaks or restart service
+
+📋 Checklist:
+[ ] High CPU Usage
+[ ] High Error Rate
+[ ] Slow Response
+[ ] High Memory Usage
+==================================================
+
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 15:01:43
+Service       : user-service
+Status        : healthy
+Final Severity: LOW
+Priority Score: 0
+
+⚠ Issues Found:
+No issues detected
+
+✅ Suggested Actions:
+No action needed
+
+📋 Checklist:
+[ ] System is healthy
+==================================================
+
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 15:11:06
+Service       : payment-api
+Status        : degraded
+Final Severity: HIGH
+Priority Score: 10
+
+⚠ Issues Found:
+- CPU usage is critically high
+- Too many errors detected
+- Response time is slow
+- Memory usage is high
+
+✅ Suggested Actions:
+- Restart service or scale infrastructure
+- Check logs and API endpoints
+- Optimize database queries
+- Check memory leaks or restart service
+
+📘 Runbook Suggestions:
+
+High CPU Usage:
+  - Restart service
+  - Check running processes
+  - Scale infrastructure
+
+High Error Rate:
+  - Check logs
+  - Validate API endpoints
+  - Debug recent changes
+
+Slow Response:
+  - Optimize database queries
+  - Check network latency
+
+High Memory Usage:
+  - Check memory leaks
+  - Restart service
+
+📋 Checklist:
+[ ] High CPU Usage
+[ ] High Error Rate
+[ ] Slow Response
+[ ] High Memory Usage
+==================================================
+
+==================================================
+🚨 INCIDENT TRIAGE REPORT 🚨
+==================================================
+Time          : 2026-05-06 15:11:06
+Service       : user-service
+Status        : healthy
+Final Severity: LOW
+Priority Score: 0
+
+⚠ Issues Found:
+No issues detected
+
+✅ Suggested Actions:
+No action needed
+
+📘 Runbook Suggestions:
+No runbook actions needed
+
+📋 Checklist:
+[ ] System is healthy
+==================================================
+

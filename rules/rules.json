@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "name": "High CPU Usage",
+      "condition": "cpu_usage > 90",
+      "severity": "HIGH",
+      "message": "CPU usage is critically high",
+      "action": "Restart service or scale infrastructure"
+    },
+    {
+      "name": "High Error Rate",
+      "condition": "error_rate > 50",
+      "severity": "HIGH",
+      "message": "Too many errors detected",
+      "action": "Check logs and API endpoints"
+    },
+    {
+      "name": "Slow Response",
+      "condition": "response_time > 1000",
+      "severity": "MEDIUM",
+      "message": "Response time is slow",
+      "action": "Optimize database queries"
+    },
+    {
+      "name": "High Memory Usage",
+      "condition": "memory_usage > 80",
+      "severity": "MEDIUM",
+      "message": "Memory usage is high",
+      "action": "Check memory leaks or restart service"
+    }
+  ]
+}
